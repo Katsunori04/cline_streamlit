@@ -1,0 +1,21 @@
+# Include only rule files (*.md)
+# Ignore everything else
+
+# Ignore all files by default
+*
+
+# But track markdown rule files
+!*.md
+
+# Track this .gitignore itself
+!.gitignore
+
+# Ignore any backup or temporary files
+*.bak
+*.tmp
+*~
+
+# Explicitly ignore Python files
+*.py
+*.pyc
+__pycache__/

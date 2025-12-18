@@ -1,0 +1,13 @@
+# Ignore everything
+*
+
+# But track these files/directories
+!.gitignore
+!AGENTS.md
+!.clinerules/
+!.clinerules/**
+
+# Still ignore Python cache in .clinerules
+.clinerules/__pycache__/
+.clinerules/*.py
+.clinerules/*.pyc
